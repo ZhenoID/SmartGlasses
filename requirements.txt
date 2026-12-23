@@ -1,0 +1,10 @@
+transformers==4.51.3
+accelerate
+Pillow
+fastapi
+uvicorn
+python-multipart
+opencv-python
+psutil
+pandas
+matplotlib

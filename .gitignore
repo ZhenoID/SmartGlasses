@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+received_images/
+images/
+main.ipynb
